@@ -1,5 +1,9 @@
 # LLM-CWB — Detecting Confidently Wrong Reasoning in LLMs via a Grid Navigation Benchmark
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](./LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-38bdf8.svg)](https://www.python.org/)
+[![Benchmark: 1200 Samples](https://img.shields.io/badge/Benchmark-1200%20Grid%20Decisions-8b5cf6.svg)](./results/)
+
 > **一句话**：用 1200 个栅格导航决策样本实测发现，DeepSeek / GLM / Kimi 在答错时**平均自报置信度仍是 100%**——
 > 自报置信度完全饱和，不含任何可用的自我可信信号。因此本项目不依赖模型自评，而是外置一个分级权限安全层（A0–A3）：
 > 在栅格运动学、真实 LLM 闭环、AirSim 物理引擎三种保真度下，A1 门控把碰撞率**稳定压到 0**。
@@ -126,3 +130,7 @@ docs/               design notes and per-experiment reports
 
 Undergraduate thesis pre-study (2026.01–2026.06), continuing as the formal thesis project.
 Author: Yerhan Awuzibieke (叶尔汗·阿吾孜别克), Shandong University of Technology.
+
+## 8. License
+
+Released under the [MIT License](./LICENSE).
